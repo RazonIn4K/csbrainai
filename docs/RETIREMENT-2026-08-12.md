@@ -48,9 +48,8 @@ mirror workflow, and the GitLab CI definition from active source. After the
 packet is accepted on `main`, the repository workflows are disabled, issue
 `#29` is closed with the exact receipt, the stale GitHub homepage URL is
 cleared, and the GitHub repository is archived. The repository-scoped
-`GITLAB_MIRROR_TOKEN` secret name remains retained but unusable by the removed,
-disabled mirror path because its ownership and reuse outside this project were
-not proven; no value was read.
+`GITLAB_MIRROR_TOKEN` was retained because its ownership and reuse outside this
+project were not proven; the removed mirror path cannot consume it.
 
 The repository is archived rather than deleted. No source branch, Git history,
 GitHub Actions log, historical deployment record, database, provider project,

@@ -2,7 +2,7 @@
 
 > **Retired 2026-08-12.** This document preserves the historical GitLab scanner
 > design. The GitHub mirror workflow and `.gitlab-ci.yml` were removed, and the
-> GitHub-to-GitLab webhook was deactivated. Current GitLab project, pipeline,
+> GitHub-side webhook was verified inactive. GitLab-side project, pipeline,
 > artifact, and credential state was not authenticated during retirement. Do
 > not treat the sections below as an active integration. See
 > [`RETIREMENT-2026-08-12.md`](./RETIREMENT-2026-08-12.md).

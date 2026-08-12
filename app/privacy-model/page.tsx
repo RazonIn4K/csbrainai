@@ -130,12 +130,13 @@ export default function PrivacyModelPage() {
         <h2 id="privacy-verify" className="visually-hidden">
           Inspect the archived contract
         </h2>
-        <pre className="code-block">{`# Historical response contract; no public endpoint is supported.
+        <pre className="code-block">{`# Historical generated-answer response; no public endpoint is supported.
 {
   "answer": "...",
   "citations": [],
-  "q_hash": "<HMAC-SHA256>",
-  "q_len": 12
+  "q_hash": "0123456789abcdef0123456789abcdef0123456789abcdef0123456789abcdef",
+  "q_len": 12,
+  "tokensUsed": 42
 }`}</pre>
         <p className="source-note">
           Retirement boundary: docs/RETIREMENT-2026-08-12.md · historical privacy design:
