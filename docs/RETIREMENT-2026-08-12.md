@@ -45,10 +45,11 @@ The following was observed on 2026-08-12 before retirement:
 
 The retirement packet removes the scheduled evaluation workflow, the GitLab
 mirror workflow, and the GitLab CI definition from active source. After the
-packet is accepted on `main`, the repository workflows are disabled, the
-repository mirror secret is removed, issue `#29` is closed with the exact
-receipt, the stale GitHub homepage URL is cleared, and the GitHub repository is
-archived.
+packet is accepted on `main`, the repository workflows are disabled, issue
+`#29` is closed with the exact receipt, the stale GitHub homepage URL is
+cleared, and the GitHub repository is archived. The repository-scoped
+`GITLAB_MIRROR_TOKEN` was retained because its ownership and reuse outside this
+project were not proven; the removed mirror path cannot consume it.
 
 The repository is archived rather than deleted. No source branch, Git history,
 GitHub Actions log, historical deployment record, database, provider project,
