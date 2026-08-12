@@ -126,18 +126,21 @@ export default function PrivacyModelPage() {
       </section>
 
       <section className="run-band" aria-labelledby="privacy-verify">
-        <p className="eyebrow">Verify it yourself</p>
+        <p className="eyebrow">Inspect the archived contract</p>
         <h2 id="privacy-verify" className="visually-hidden">
-          Verify it yourself
+          Inspect the archived contract
         </h2>
-        <pre className="code-block">{`curl -X POST https://csbrainai.vercel.app/api/answer \\
-  -H "Content-Type: application/json" \\
-  -d '{"query":"What is RAG?"}'
-# the response returns q_hash and q_len — exactly what was retained`}</pre>
+        <pre className="code-block">{`# Historical response contract; no public endpoint is supported.
+{
+  "answer": "...",
+  "citations": [],
+  "q_hash": "<HMAC-SHA256>",
+  "q_len": 12
+}`}</pre>
         <p className="source-note">
-          Source of truth: docs/PRIVACY.md (threat model, GDPR/CCPA/HIPAA notes, audit checklist,
-          incident response) · implementation: lib/crypto-utils.ts, lib/sentry-utils.ts,
-          lib/rate-limiter.ts
+          Retirement boundary: docs/RETIREMENT-2026-08-12.md · historical privacy design:
+          docs/PRIVACY.md · implementation: lib/crypto-utils.ts, lib/sentry-utils.ts,
+          lib/rate-limiter.ts. The archived source is inspectable; hosted behavior is unavailable.
         </p>
       </section>
     </main>

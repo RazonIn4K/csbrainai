@@ -1,11 +1,21 @@
 # GitLab CI/CD Security Integration - csbrainai
 
-This project is integrated with GitLab CI/CD (mirroring to `gitlab.com/razonin4k/csbrainai-ci`) to run automated security scanning and vulnerability checks.
+> **Retired 2026-08-12.** This document preserves the historical GitLab scanner
+> design. The GitHub mirror workflow and `.gitlab-ci.yml` were removed, and the
+> GitHub-to-GitLab webhook was deactivated. Current GitLab project, pipeline,
+> artifact, and credential state was not authenticated during retirement. Do
+> not treat the sections below as an active integration. See
+> [`RETIREMENT-2026-08-12.md`](./RETIREMENT-2026-08-12.md).
 
-## Pipeline Scoping
-To optimize runner usage and prevent scanner noise on feature branches, the pipeline is configured with a global `workflow:rules` constraint. Pipelines will **only run on commits to the `main` branch**.
+Historically, the repository mirrored to
+`gitlab.com/razonin4k/csbrainai-ci` for security scanning.
 
-## Security Scanners Enabled
+## Historical pipeline scoping
+
+The removed source configured a global `workflow:rules` constraint for commits
+to `main`.
+
+## Historical scanner configuration
 
 ### 1. SAST (Static Application Security Testing)
 - **Purpose:** Analyzes the source code statically to identify vulnerability patterns, security flaws, and code quality weaknesses before deployment.
@@ -21,6 +31,7 @@ To optimize runner usage and prevent scanner noise on feature branches, the pipe
 
 ### 4. DAST (Dynamic Application Security Testing)
 - **Purpose:** Runs dynamic vulnerability scans against the deployed application's staging/preview URL to check for live runtime vulnerabilities (such as XSS, SQLi, and configuration flaws).
-- **Target URL:** `https://csbrainai-git-main-razs-projects-29d4f2e6.vercel.app`
-- **Trigger Rule:** **Manual Only**. For safety, the `dast` job must be manually triggered from the GitLab pipeline interface to prevent automated active scans on every push.
+- **Historical target URL (unavailable):**
+  `https://csbrainai-git-main-razs-projects-29d4f2e6.vercel.app`
+- **Historical trigger rule:** manual only.
 - **Template:** `DAST.gitlab-ci.yml`
