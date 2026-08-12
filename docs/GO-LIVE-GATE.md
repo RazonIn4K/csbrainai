@@ -1,8 +1,13 @@
 # Go-Live Readiness Gate
 
+> **Retired 2026-08-12.** This is a preserved historical launch checklist, not
+> an active go-live plan. The Vercel project and public alias are unavailable.
+> See [`RETIREMENT-2026-08-12.md`](./RETIREMENT-2026-08-12.md).
+
 ## Overview
 
-This checklist ensures the RAG system is production-ready with all security, privacy, and operational requirements met.
+This historical checklist documented the conditions that would have been
+required for production readiness. It is not satisfied or active.
 
 ## Pre-Launch Checklist
 
@@ -183,7 +188,7 @@ This checklist ensures the RAG system is production-ready with all security, pri
   - [ ] Deployment rollback tested
 
 - [ ] **DNS & CDN**
-  - [x] Public Vercel alias configured (csbrainai.vercel.app)
+  - [ ] Public Vercel alias unavailable; project absent at retirement readback
   - [ ] Custom domain configured, if needed
   - [ ] CDN enabled (Vercel/Cloudflare)
   - [ ] DDoS protection enabled
