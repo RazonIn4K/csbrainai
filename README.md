@@ -1,6 +1,15 @@
 # CSBrainAI
 
-**Privacy-first RAG workbench for technical teams** — Supabase + pgvector, OpenAI, and Sentry
+> [!IMPORTANT]
+> **Retired on August 12, 2026.** This repository is preserved as a read-only
+> engineering archive. It has no supported public deployment, scheduled
+> evaluation lane, GitLab mirror, or production service. Do not rely on the
+> historical Vercel URLs or operational instructions below. See
+> [`docs/RETIREMENT-2026-08-12.md`](./docs/RETIREMENT-2026-08-12.md) for the
+> verified closeout boundary and recovery notes.
+> Sections below the banner are preserved historical project documentation.
+
+**Historical privacy-first RAG workbench source** — Supabase + pgvector, OpenAI, and Sentry
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.0-blue.svg)](https://www.typescriptlang.org/)
 [![Next.js](https://img.shields.io/badge/Next.js-16-black.svg)](https://nextjs.org/)
@@ -20,8 +29,8 @@ CSBrainAI is a **privacy-first RAG workbench** for technical teams that need int
 - 🤖 **OpenAI Integration**: text-embedding-3-small + gpt-4o-mini
 - 🛡️ **Security**: CSP, rate limiting (10 req/min), HSTS
 - 📊 **Observability**: Sentry L5 tool with PII scrubbing
-- 🧪 **Nightly Evals**: Automated quality testing via GitHub Actions
-- ⚡ **Production-Ready**: Type-safe, tested, documented
+- 🧪 **Historical eval harness**: Retained in source; scheduled execution is retired
+- 📦 **Archived source**: Preserved for inspection and possible local study; not an active service
 
 ---
 

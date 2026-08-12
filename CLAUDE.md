@@ -1,7 +1,16 @@
 # CLAUDE.md
 
-CSBrainAI is a **privacy-first RAG workbench for technical teams** — a product
-demo for cited answers, private telemetry, evals, and retrieval architecture.
+## Repository status
+
+CSBrainAI was retired on 2026-08-12 and is preserved as a read-only engineering
+archive. Do not restore a deployment, schedule evaluations, configure secrets,
+call providers, ingest data, or present the historical URLs as live without a
+new owner-approved recovery packet. The retirement receipt is
+`docs/RETIREMENT-2026-08-12.md`.
+
+CSBrainAI is the historical source for a **privacy-first RAG workbench for
+technical teams** — a product demo for cited answers, private telemetry, evals,
+and retrieval architecture.
 See `docs/BRAND-BOUNDARY.md` for what this property is and is not; see
 `docs/OVERHAUL-PLAN.md` for the active PR plan.
 

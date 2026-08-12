@@ -1,7 +1,16 @@
 # Operations — Production API Recovery Runbook
 
-Status: **OPEN INCIDENT** — production `/api/answer` returns 500 on every query.
-Opened: 2026-06-09. Update this section when resolved.
+Status: **RETIRED 2026-08-12** — the owner selected repository-only retirement.
+The Vercel project is absent and its aliases are unavailable, so this preserved
+runbook must not be treated as an open production-recovery instruction. See
+[`RETIREMENT-2026-08-12.md`](./RETIREMENT-2026-08-12.md).
+
+Historical incident opened: 2026-06-09.
+
+Everything below this point is preserved historical diagnosis. Instructions to
+restore providers, redeploy, or re-enable nightly evaluation are superseded and
+must not be executed without the recovery approval defined in the retirement
+receipt.
 
 ## Incident summary
 
